@@ -347,21 +347,38 @@
       "commit_sha": "679dc4e6c7e9b85c842b75b6d1c04227464bb77e",
       "commit_message": "chore(cloud-sync): periodic server state reconciliation",
       "delay_days": 3
+    },
+    {
+      "date": "2026-12-14T14:00:10Z",
+      "event": "commit_scheduled",
+      "reason": "scheduled_trigger",
+      "next_commit_at": "2026-12-19T14:00:10Z",
+      "commit_message": "chore(cloud-sync): scheduled cloud environment sync",
+      "delay_days": 5
+    },
+    {
+      "date": "2026-12-14T14:00:10Z",
+      "event": "commit_completed",
+      "reason": "heartbeat",
+      "next_commit_at": "2026-12-19T14:00:10Z",
+      "commit_sha": "b141c8a163dcbe08dee15fbabc43d64e74c69003",
+      "commit_message": "chore(cloud-sync): scheduled cloud environment sync",
+      "delay_days": 5
     }
   ],
-  "last_commit": "2026-12-10T14:26:31Z",
-  "last_commit_sha": "679dc4e6c7e9b85c842b75b6d1c04227464bb77e",
+  "last_commit": "2026-12-14T14:00:10Z",
+  "last_commit_sha": "b141c8a163dcbe08dee15fbabc43d64e74c69003",
   "next_commit": "2026-09-20",
   "days_since_last_commit": 0,
-  "days_until_next_commit": 3,
+  "days_until_next_commit": 5,
   "status": "committed",
-  "last_checked": "2026-12-10T14:26:31Z",
+  "last_checked": "2026-12-14T14:00:10Z",
   "branch": "main",
   "owner": "abyn365",
-  "next_commit_at": "2026-12-13T14:26:31Z",
+  "next_commit_at": "2026-12-19T14:00:10Z",
   "scheduler": {
     "min_delay_days": 5,
     "max_delay_days": 5,
-    "selected_delay_days": 3
+    "selected_delay_days": 5
   }
 }
